@@ -1,0 +1,6 @@
+{
+  "name": "FlappyHero",
+  "description": "An arcade tap-to-fly game where you guide FlappyHero past endless pipe obstacles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
